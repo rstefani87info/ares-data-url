@@ -1,0 +1,21 @@
+{
+  "name": "@ares/data-url",
+  "version": "1.0.0",
+  "description": "URL utilities",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "url",
+    "querystring",
+    "uri"
+  ],
+  "author": "Roberto Stefani",
+  "license": "MIT",
+  "exports": {
+    ".": "./src/index.js",
+    "./*": "./src/*"
+  }
+}
